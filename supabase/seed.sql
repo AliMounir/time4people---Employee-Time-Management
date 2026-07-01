@@ -1,0 +1,2 @@
+-- No demo organization is seeded by default.
+-- Create the first company and admin/HR user through the app setup screen.
